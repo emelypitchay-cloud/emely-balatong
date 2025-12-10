@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Emely B. Pichay</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #eef2f7;
+            font-family: "Segoe UI", Arial, sans-serif;
+            padding: 40px 0;
+        }
+        .resume-container {
+            max-width: 850px;
+            margin: auto;
+            background: #fff;
+            border-radius: 10px;
+            padding: 40px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+            border-left: 8px solid #0d6efd;
+        }
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #0d6efd;
+            border-bottom: 2px solid #0d6efd;
+            margin-bottom: 15px;
+            padding-bottom: 4px;
+            text-transform: uppercase;
+        }
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #0d6efd;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        @media print {
+            #printBtn { display: none; }
+            body { background: white; }
+            .resume-container { box-shadow: none; border-left: 4px solid black; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume-container">
+
+    <!-- HEADER -->
+    <div class="text-center mb-4">
+        <img src="pic.jpg" class="profile-img mb-3" alt="Profile Photo">
+        <h2 class="fw-bold">EMELY B. PICHAY</h2>
+        <p class="mb-1">Cabusligan, Bantay, Ilocos Sur</p>
+        <p class="mb-1">Contact No. 0939-222-5216</p>
+        <p>Email: emelypichay02@gmail.com</p>
+
+        <button id="printBtn" class="btn btn-outline-primary btn-sm mt-3">Print Resume</button>
+    </div>
+
+    <!-- OBJECTIVE -->
+    <div class="mb-4">
+        <h3 class="section-title">Objective</h3>
+        <p>
+            My career objective is to gain meaningful experience through an industry leading work immersion program. 
+            I am seeking a program where I can apply my knowledge and skills to gain valuable hands-on experience in a 
+            professional setting. I am eager to learn and develop new skills in a challenging environment, while also 
+            making meaningful contributions to the organization. I am confident that my dedication and enthusiasm will 
+            be a valuable asset to the team.
+        </p>
+    </div>
+
+    <!-- PROFILE SUMMARY -->
+    <div class="mb-4">
+        <h3 class="section-title">Profile Summary</h3>
+        <p><strong>Date of Birth:</strong> April 28, 2005</p>
+        <p><strong>Age:</strong> 20 years old</p>
+        <p><strong>Civil Status:</strong> Single</p>
+        <p><strong>Sex:</strong> Female</p>
+        <p><strong>Nationality:</strong> Filipino</p>
+        <p><strong>Religion:</strong> Roman Catholic</p>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="mb-4">
+        <h3 class="section-title">Education</h3>
+
+         <p><strong>College</strong><br>
+        Ilocos Sur Community College<br>
+        Zone 5, Bantay, Ilocos Sur<br>
+        Year: Present</p>
+
+        <p><strong>SENIOR HIGH SCHOOL</strong><br>
+        Ilocos Sur Community College<br>
+        Zone 5, Bantay, Ilocos Sur<br>
+        Year: 2021–2022</p>
+
+        <p><strong>JUNIOR HIGH SCHOOL</strong><br>
+        Belen National High School<br>
+        Belen, San Ildefonso, Ilocos Sur<br>
+        Year: 2017–2021</p>
+
+        <p><strong>ELEMENTARY</strong><br>
+        Cabusligan–Quimmarayan Elementary School<br>
+        Cabusligan, Bantay, Ilocos Sur<br>
+        Year: 2010–2017</p>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="mb-4">
+        <h3 class="section-title">Skills and Competencies</h3>
+        <ul>
+            <li>Leadership skills</li>
+            <li>Interpersonal skills</li>
+            <li>Eager to learn</li>
+        </ul>
+    </div>
+
+  <!-- CHARACTER REFERENCES -->
+<div class="mb-4">
+    <h3 class="section-title">Character References</h3>
+
+
+    <p><strong>Yolanda Vasquez</strong><br>
+    Brgy. Kagawad<br>
+    0926-258-8792</p>
+
+    <p class="mt-4">
+        I hereby certify that the above information are true and correct to the best of my knowledge and belief.
+    </p><br>
+
+    <p class="fw-bold mt-3 text-end" style="text-align: right;">
+        EMELY PICHAY<br>
+        Applicant
+    </p>
+</div>
+
+
+</div>
+
+<script>
+// Print Button
+document.getElementById("printBtn").onclick = () => window.print();
+</script>
+
+</body>
+</html>
